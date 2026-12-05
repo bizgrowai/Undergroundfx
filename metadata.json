@@ -1,0 +1,6 @@
+{
+  "name": "Underground FX",
+  "description": "AI video production and visual effects rooted in hip-hop. Cinematic music videos, surreal scenes, visualizers, and release visuals. Bring your vision to Underground FX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
